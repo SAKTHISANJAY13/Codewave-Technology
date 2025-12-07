@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  background: #0b0f17;
+  font-family: "Inter", sans-serif;
+  color: #eaf2ff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
